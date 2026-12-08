@@ -1784,3 +1784,26 @@ footer a {
 .site-header nav a[aria-current="page"]::after {
     transform: scaleX(1);
 }
+
+/* Gallery block with no media yet */
+.gallery-placeholder {
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 8px;
+    aspect-ratio: 16 / 9;
+    padding: 24px;
+    border: 1px solid var(--ink);
+    border-radius: 16px;
+    background: var(--pink);
+    box-shadow: 6px 6px 0 var(--yellow);
+    text-align: center;
+}
+
+.gallery-placeholder p {
+    margin: 0;
+}
+
+.project-info p + p:not(.login-note) {
+    margin-top: 0.8em;
+}
