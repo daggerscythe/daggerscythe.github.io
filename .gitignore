@@ -1,2 +1,5 @@
 # Over GitHub's 100 MB file limit; the zipped copy (exes/ClamIt_Windows.zip) is what the site links to
 exes/ClamIt.exe
+
+# Over GitHub's 100 MB limit; the site links to the GitHub release instead
+exes/KitchenRush_Windows_v1.0.zip
